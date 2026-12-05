@@ -23,3 +23,5 @@
 ^CRAN-SUBMISSION$
 ^tests/testthat/fixtures$
 ^vignettes$
+^AGENTS\.md$
+^CLAUDE\.md$
