@@ -37,6 +37,7 @@ coverage/
 .codex/
 .claude/
 AGENTS.md
+CLAUDE.md
 
 # Websit build outputs
 docs/
